@@ -1,0 +1,6 @@
+{
+  "name": "Apex Habits",
+  "description": "Offline-first habit tracker with streaks, analytics, focus timer, journal, goals, challenges, reminders, and local encrypted backups.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

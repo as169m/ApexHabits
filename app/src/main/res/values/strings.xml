@@ -1,0 +1,105 @@
+<resources>
+    <string name="app_name">Apex Habits</string>
+    <string name="app_tagline">Build lasting consistency, offline and private.</string>
+
+    <!-- Navigation -->
+    <string name="nav_today">Today</string>
+    <string name="nav_habits">Habits</string>
+    <string name="nav_add">Add</string>
+    <string name="nav_stats">Stats</string>
+    <string name="nav_profile">Profile</string>
+
+    <!-- Greetings -->
+    <string name="greeting_morning">Good Morning, %1$s</string>
+    <string name="greeting_afternoon">Good Afternoon, %1$s</string>
+    <string name="greeting_evening">Good Evening, %1$s</string>
+    <string name="greeting_night">Good Night, %1$s</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_get_started">Get Started</string>
+    <string name="onboarding_title_1">Build Better Habits</string>
+    <string name="onboarding_desc_1">Turn ambitious goals into effortless daily routines with smart scheduling and instant offline tracking.</string>
+    <string name="onboarding_title_2">Stay Consistent</string>
+    <string name="onboarding_desc_2">Protect your momentum with intelligent streak rules, skip support, pause windows, and gentle reminders.</string>
+    <string name="onboarding_title_3">Track Your Progress</string>
+    <string name="onboarding_desc_3">Explore deep analytics, contribution heatmaps, focus sessions, and mood correlations on-device.</string>
+    <string name="onboarding_title_4">Become Your Best Self</string>
+    <string name="onboarding_desc_4">Personalize your rhythm, pick starter habits, and keep every record 100%% private on your phone.</string>
+
+    <!-- Dashboard -->
+    <string name="today_progress">Daily Progress</string>
+    <string name="completed">Completed</string>
+    <string name="pending">Pending</string>
+    <string name="skipped">Skipped</string>
+    <string name="missed">Missed</string>
+    <string name="paused">Paused</string>
+    <string name="complete_all">Complete All</string>
+    <string name="complete_all_title">Complete remaining habits?</string>
+    <string name="complete_all_msg">This marks all pending Yes/No habits scheduled for today as completed.</string>
+    <string name="all_done_title">Perfect Day Achieved!</string>
+    <string name="all_done_subtitle">+50 bonus XP earned. Incredible consistency!</string>
+    <string name="no_habits_today">No habits scheduled for this day</string>
+    <string name="no_habits_hint">Tap the + button to create a habit or explore templates.</string>
+    <string name="future_date_locked">Future entries cannot be completed early.</string>
+
+    <!-- Time of Day -->
+    <string name="time_early_morning">Early Morning</string>
+    <string name="time_morning">Morning Routine</string>
+    <string name="time_afternoon">Afternoon Routine</string>
+    <string name="time_evening">Evening Routine</string>
+    <string name="time_night">Night Routine</string>
+    <string name="time_anytime">Anytime</string>
+
+    <!-- Actions -->
+    <string name="action_save">Save</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_edit">Edit</string>
+    <string name="action_confirm">Confirm</string>
+    <string name="action_skip">Skip</string>
+    <string name="action_undo">Undo</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_archive">Archive</string>
+    <string name="action_duplicate">Duplicate</string>
+    <string name="action_reset">Reset</string>
+    <string name="action_export">Export</string>
+    <string name="action_close">Close</string>
+
+    <!-- Widgets -->
+    <string name="widget_today_desc">View pending habits and mark them done right from your home screen.</string>
+    <string name="widget_progress_desc">Track today\'s completion percentage at a glance.</string>
+    <string name="widget_streak_desc">Show your current and longest habit streak.</string>
+    <string name="widget_quote_desc">Daily motivational quote from Apex Habits.</string>
+    <string name="widget_water_desc">Quickly log water glasses directly from your home screen.</string>
+    <string name="widget_single_desc">Track one pinned habit with quick completion.</string>
+
+    <!-- Settings & Security -->
+    <string name="settings_title">Settings</string>
+    <string name="theme_system">System</string>
+    <string name="theme_dark">Dark</string>
+    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_light">Light</string>
+    <string name="notifications_channel_reminders">Habit Reminders</string>
+    <string name="notifications_channel_reminders_desc">Scheduled reminders for your daily habits.</string>
+    <string name="notifications_channel_summaries">Daily Summaries</string>
+    <string name="notifications_channel_summaries_desc">Morning, evening, and milestone summaries.</string>
+    <string name="notifications_channel_timer">Focus Timer</string>
+    <string name="notifications_channel_timer_desc">Ongoing countdown and stopwatch notifications.</string>
+    <string name="notif_action_complete">Mark Done</string>
+    <string name="notif_action_snooze">Snooze 10m</string>
+    <string name="notif_action_skip">Skip Today</string>
+    <string name="pin_lock_title">App Locked</string>
+    <string name="pin_lock_subtitle">Enter your PIN to access Apex Habits</string>
+    <string name="pin_incorrect">Incorrect PIN. Try again.</string>
+
+    <!-- Accessibility -->
+    <string name="cd_add_habit">Add new habit</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_profile">Open profile</string>
+    <string name="cd_calendar">Open calendar</string>
+    <string name="cd_notifications">Reminder notifications</string>
+    <string name="cd_complete_habit">Toggle habit completion</string>
+</resources>

@@ -1,0 +1,80 @@
+<resources>
+    <string name="app_name">एपेक्स हैबिट्स</string>
+    <string name="app_tagline">ऑफ़लाइन और निजी रूप से निरंतरता बनाएं।</string>
+
+    <!-- Navigation -->
+    <string name="nav_today">आज</string>
+    <string name="nav_habits">आदतें</string>
+    <string name="nav_add">जोड़ें</string>
+    <string name="nav_stats">आँकड़े</string>
+    <string name="nav_profile">प्रोफ़ाइल</string>
+
+    <!-- Greetings -->
+    <string name="greeting_morning">सुप्रभात, %1$s</string>
+    <string name="greeting_afternoon">नमस्कार, %1$s</string>
+    <string name="greeting_evening">शुभ संध्या, %1$s</string>
+    <string name="greeting_night">शुभ रात्रि, %1$s</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_skip">छोड़ें</string>
+    <string name="onboarding_next">आगे</string>
+    <string name="onboarding_get_started">शुरू करें</string>
+    <string name="onboarding_title_1">बेहतर आदतें बनाएं</string>
+    <string name="onboarding_desc_1">स्मार्ट शेड्यूलिंग और ऑफ़लाइन ट्रैकिंग के साथ अपने लक्ष्यों को दैनिक दिनचर्या में बदलें।</string>
+    <string name="onboarding_title_2">निरंतर बने रहें</string>
+    <string name="onboarding_desc_2">बुद्धिमान स्ट्रीक नियमों, स्किप विकल्प और सौम्य रिमाइंडर के साथ अपनी गति बनाए रखें।</string>
+    <string name="onboarding_title_3">अपनी प्रगति देखें</string>
+    <string name="onboarding_desc_3">विस्तृत चार्ट, हीटमैप, फ़ोकस टाइमर और मूड विश्लेषण सीधे अपने फ़ोन पर देखें।</string>
+    <string name="onboarding_title_4">अपने सर्वश्रेष्ठ रूप में आएं</string>
+    <string name="onboarding_desc_4">अपनी दिनचर्या चुनें और अपना सारा डेटा 100%% सुरक्षित और निजी रखें।</string>
+
+    <!-- Dashboard -->
+    <string name="today_progress">दैनिक प्रगति</string>
+    <string name="completed">पूर्ण</string>
+    <string name="pending">बाकी</string>
+    <string name="skipped">छोड़ा गया</string>
+    <string name="missed">छूटा हुआ</string>
+    <string name="paused">विराम</string>
+    <string name="complete_all">सभी पूर्ण करें</string>
+    <string name="complete_all_title">बाकी आदतें पूर्ण करें?</string>
+    <string name="complete_all_msg">यह आज की सभी बाकी हाँ/नहीं आदतों को पूर्ण चिह्नित कर देगा।</string>
+    <string name="all_done_title">शानदार! सभी आदतें पूर्ण!</string>
+    <string name="all_done_subtitle">+50 बोनस XP अर्जित किया गया।</string>
+    <string name="no_habits_today">आज के लिए कोई आदत निर्धारित नहीं है</string>
+    <string name="no_habits_hint">नई आदत बनाने के लिए + बटन दबाएं।</string>
+    <string name="future_date_locked">भविष्य की तिथियों को पहले से पूर्ण नहीं किया जा सकता।</string>
+
+    <!-- Time of Day -->
+    <string name="time_early_morning">प्रातः काल</string>
+    <string name="time_morning">सुबह की दिनचर्या</string>
+    <string name="time_afternoon">दोपहर की दिनचर्या</string>
+    <string name="time_evening">शाम की दिनचर्या</string>
+    <string name="time_night">रात की दिनचर्या</string>
+    <string name="time_anytime">किसी भी समय</string>
+
+    <!-- Actions -->
+    <string name="action_save">सहेजें</string>
+    <string name="action_cancel">रद्द करें</string>
+    <string name="action_delete">हटाएं</string>
+    <string name="action_edit">संपादित करें</string>
+    <string name="action_confirm">पुष्टि करें</string>
+    <string name="action_skip">छोड़ें</string>
+    <string name="action_undo">पूर्ववत करें</string>
+    <string name="action_pause">रोकें</string>
+    <string name="action_resume">जारी रखें</string>
+    <string name="action_archive">संग्रहित करें</string>
+    <string name="action_duplicate">प्रतिलिपि बनाएं</string>
+    <string name="action_reset">रीसेट करें</string>
+    <string name="action_export">निर्यात करें</string>
+    <string name="action_close">बंद करें</string>
+
+    <!-- Settings & Security -->
+    <string name="settings_title">सेटिंग्स</string>
+    <string name="theme_system">सिस्टम</string>
+    <string name="theme_dark">डार्क</string>
+    <string name="theme_amoled">AMOLED</string>
+    <string name="theme_light">लाइट</string>
+    <string name="pin_lock_title">ऐप लॉक है</string>
+    <string name="pin_lock_subtitle">एपेक्स हैबिट्स खोलने के लिए पिन दर्ज करें</string>
+    <string name="pin_incorrect">गलत पिन। पुनः प्रयास करें।</string>
+</resources>
